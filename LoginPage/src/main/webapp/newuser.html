@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>New User</title>
+
+<style>
+.hello {
+	background-color: #90D5FF;
+}
+</style>
+
+<script>
+	function mymethod() {
+		var username = document.getElementById("name").value;
+		var pswd = document.getElementById("pwd").value;
+		var cpswd = document.getElementById("cpwd").value;
+
+		if (username === "") {
+			alert("Please enter username");
+			return false;
+		}
+
+		if (pswd === "") {
+			alert("Please enter password");
+			return false;
+		}
+
+		if (cpswd === "") {
+			alert("Please confirm your password");
+			return false;
+		}
+
+		if (pswd !== cpswd) {
+			alert("Passwords do not match");
+			return false;
+		}
+
+		return true;
+	}
+</script>
+</head>
+
+<body class="hello">
+	<h1 align="center">Register Form</h1>
+
+	<form action="welcome.html" onsubmit="return mymethod()">
+		<table align="center">
+			<tr>
+				<td>UserName</td>
+				<td><input type="text" id="name" name="username"></td>
+			</tr>
+
+			<tr>
+				<td>Password</td>
+				<td><input type="password" id="pwd" name="password"></td>
+			</tr>
+
+			<tr>
+				<td>Confirm Password</td>
+				<td><input type="password" id="cpwd" name="confirm_password"></td>
+			</tr>
+
+			<tr>
+				<td></td>
+				<td><input type="submit" value="Sign up"></td>
+			</tr>
+		</table>
+	</form>
+</body>
+</html>

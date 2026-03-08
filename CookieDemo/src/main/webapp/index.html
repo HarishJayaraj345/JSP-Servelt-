@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<form action="User" method ="post"> 
+     user name:<input type="text" name="name"><br>
+     city:<input type="text" name="city"><br>
+     <input type="submit" value="login">
+</form>
+
+</body>
+</html>
+
+<!-- 1. Browser loads form
+2. User submits form
+3. POST /User  ───────────────▶ Servlet
+4. forward() ───────────────▶ createcookie.jsp
+5. Response with Set-Cookie ◀─ Server
+6. Browser stores cookies
+7. GET readcookie.jsp ───────▶ (cookies sent)
+8. Server reads cookies
+9. GET deletecookie.jsp ─────▶
+10. Set-Cookie Max-Age=0 ◀─── Server
+11. Browser deletes cookies -->
